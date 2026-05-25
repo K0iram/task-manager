@@ -1,0 +1,17 @@
+{
+  "name": "function-todos",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "dev:web": "npm run dev -w apps/web",
+    "dev:api": "dotnet run --project apps/api",
+    "build": "npm run build -w apps/web && dotnet build",
+    "build:web": "npm run build -w apps/web",
+    "build:api": "dotnet build apps/api",
+    "restore:api": "dotnet restore apps/api",
+    "test:api": "dotnet test tests/FunctionTodos.Api.Tests/FunctionTodos.Api.Tests.csproj"
+  }
+}

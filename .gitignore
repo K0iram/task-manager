@@ -1,0 +1,10 @@
+bin/
+obj/
+node_modules/
+.next/
+out/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+.env*.local

@@ -1,0 +1,6 @@
+@FunctionTodos.Api_HostAddress = http://localhost:5000
+
+GET {{FunctionTodos.Api_HostAddress}}/api/todos/
+Accept: application/json
+
+###
